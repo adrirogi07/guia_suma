@@ -1,6 +1,41 @@
 # guia_suma
 Renovar viajes suma metro valencia zona AB
 
+<h3>Anexo</h3>
+
+<p>
+Texto para claves: <br>
+9B2C3E00B561 
+3E0557273982 
+4427385D72AB 
+40454EE64229 
+E87E3554727E 
+66A4932816D3 
+CB5ED0E57B08 
+C0C1C2C3C4C5 
+B0B1B2B3B4B5 
+A8844B0BCA06 
+B456E1951216 
+749934CC8ED3 
+B54D99618ADC 
+68C867397AD5 
+B19A0664ECA6 
+8D96A0BA7234 
+08D6A7765640 
+AE381EA0811B 
+120A7837BB5D 
+86CCAAE576A2 
+</p>
+
+<p>Archivo para suma ab con 10 viajes: 
+https://drive.google.com/file/d/1a_yMdoqvbbGOrNk75D70aJnZc9xK4R3I/view?usp=drivesdk 
+</p>
+
+<p>
+Otros archivos (usar bajo tu propio riesgo) 
+https://drive.google.com/drive/folders/1x6FBATDMBDdVYnwUb8V2t6mNfqJcUVYH
+</p>
+
 <p align="center">
   <img width="435" height="978" alt="image" src="https://github.com/user-attachments/assets/9eb54321-0976-4128-a5d4-8607fba9c951" />
 </p>
@@ -66,9 +101,17 @@ Renovar viajes suma metro valencia zona AB
 </p>
 
 <p align="center">
-  <img width="449" height="789" alt="image" src="https://github.com/user-attachments/assets/fc98ff99-6c72-4784-8303-b4b544f04962" />
+  <img width="450" height="539" alt="image" src="https://github.com/user-attachments/assets/8dc24452-0eae-4b47-a270-e2b19e2d53cd" />
 </p>
 
 <p align="center">
-  <img width="449" height="789" alt="image" src="https://github.com/user-attachments/assets/fc98ff99-6c72-4784-8303-b4b544f04962" />
+  <img width="439" height="949" alt="image" src="https://github.com/user-attachments/assets/df05de45-1b82-4fd4-b566-be55cf7b9bf4" />
+</p>
+
+<p align="center">
+  <img width="439" height="949" alt="image" src="https://github.com/user-attachments/assets/df05de45-1b82-4fd4-b566-be55cf7b9bf4" />
+</p>
+
+<p align="center">
+  <img width="448" height="525" alt="image" src="https://github.com/user-attachments/assets/eb43a2b4-4fb4-4eef-87ce-478a3d749938" />
 </p>
