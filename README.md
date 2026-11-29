@@ -30,5 +30,5 @@ Renovar viajes suma metro valencia zona AB
 </p>
 
 <p align="center">
-  <img width="435" height="978" alt="image" src="https://github.com/user-attachments/assets/9eb54321-0976-4128-a5d4-8607fba9c951" />
+  <img width="455" height="844" alt="image" src="https://github.com/user-attachments/assets/4632d7b9-14cc-4133-9451-4a4b247555bc" />
 </p>
