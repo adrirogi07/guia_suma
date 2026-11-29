@@ -5,7 +5,7 @@ Renovar viajes suma metro valencia zona AB
 
 <p>
 Texto para claves: <br>
-<div align="center">
+
 
 9B2C3E00B561<br>
 3E0557273982<br>
@@ -28,7 +28,6 @@ AE381EA0811B<br>
 120A7837BB5D<br>
 86CCAAE576A2
 
-</div>
 </p>
 
 <p>Archivo para suma ab con 10 viajes: 
