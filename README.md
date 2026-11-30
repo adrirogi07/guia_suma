@@ -30,13 +30,11 @@ AE381EA0811B<br>
 
 </p>
 
-<p>Archivo para suma ab con 10 viajes: <br>
-https://drive.google.com/file/d/1a_yMdoqvbbGOrNk75D70aJnZc9xK4R3I/view?usp=drivesdk 
-</p>
+[Archivo para suma ab con 10 viajes](sumaab2_10.mct)(mejor usar con suma de cartón)
+
 
 <p>
-Otros archivos (usar bajo tu propio riesgo) <br>
-https://drive.google.com/drive/folders/1x6FBATDMBDdVYnwUb8V2t6mNfqJcUVYH
+Puedes usar otros archivos bajo tu propio riesgo <br>
 </p>
 
 <p align="center">
