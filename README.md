@@ -31,7 +31,7 @@ AE381EA0811B<br>
 </p>
 
 <p>Archivo para suma ab con 10 viajes: <br>
-https://drive.google.com/file/d/1a_yMdoqvbbGOrNk75D70aJnZc9xK4R3I/view?usp=drivesdk 
+sumaab2_10.mct
 </p>
 
 <p>
